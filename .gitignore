@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+eval.log
+.pytest_cache/
+chunks_manifest.json

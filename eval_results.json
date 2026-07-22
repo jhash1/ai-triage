@@ -1,0 +1,24 @@
+{
+  "base": {
+    "n": 209,
+    "failures": 0,
+    "failure_rate": 0.0,
+    "exact_match_all_fields": 0.14354066985645933,
+    "per_field_accuracy": {
+      "type": 0.6076555023923444,
+      "queue": 0.44019138755980863,
+      "priority": 0.5885167464114832
+    }
+  },
+  "fine_tuned": {
+    "n": 209,
+    "failures": 0,
+    "failure_rate": 0.0,
+    "exact_match_all_fields": 0.16267942583732056,
+    "per_field_accuracy": {
+      "type": 0.6172248803827751,
+      "queue": 0.45454545454545453,
+      "priority": 0.5933014354066986
+    }
+  }
+}
